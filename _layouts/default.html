@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% seo %}
+{% feed_meta %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="w bar"><a class="name" href="{{ '/' | relative_url }}">Aashok Kumar Sharma</a>
+<nav><a href="{{ '/articles/' | relative_url }}">Articles</a><a href="{{ '/about/' | relative_url }}">About</a><a href="{{ site.linkedin }}">LinkedIn</a></nav></div></header>
+<main id="main" class="w">{{ content }}</main>
+<footer><div class="w"><p>General information only, not legal, tax, investment or accounting advice. For professional work, see <a href="{{ site.firm }}">Aashok F&amp;C Advisory</a>. <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p></div></footer>
+</body></html>
