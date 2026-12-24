@@ -1,0 +1,15 @@
+title: "Aashok Kumar Sharma"
+tagline: "Finance and accounting, explained by a practitioner"
+description: "Practical notes on accounting, GST, TDS, audit, compliance and FP&A by Aashok Kumar Sharma, a finance professional in Guwahati, India."
+url: "https://aashok-kumar-sharma.github.io"
+baseurl: ""
+author: {name: "Aashok Kumar Sharma"}
+lang: en_IN
+timezone: Asia/Kolkata
+future: false
+series_total: 100
+firm: "https://aashok-fc-advisory.github.io"
+linkedin: "https://www.linkedin.com/in/Aashok-Kumar-Sharma"
+plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+feed: {path: feed.xml}
+exclude: [README.md]

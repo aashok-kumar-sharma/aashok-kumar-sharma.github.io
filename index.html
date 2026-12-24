@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<section class="intro">
+<h1>I keep books true, filings current and cash visible.</h1>
+<p class="lede">I'm Aashok Kumar Sharma, a finance and accounting professional in Guwahati, India. Over 16 years I've worked across Indian GAAP, Ind AS, FP&amp;A and Indian tax, and more recently US GAAP as a remote accounting consultant for a US fintech.</p>
+<p><a class="btn" href="{{ '/articles/' | relative_url }}">Read the articles</a> <a href="{{ '/about/' | relative_url }}">More about me</a></p>
+</section>
+<section><h2>Latest from the 100-part series</h2>
+{% if site.posts.size > 0 %}<ul class="list">{% for p in site.posts limit:5 %}<li><time>{{ p.date | date: '%-d %b %Y' }}</time><div><a href="{{ p.url | relative_url }}">{{ p.title }}</a><p>{{ p.description }}</p></div></li>{% endfor %}</ul>
+{% else %}<p>The first article goes up on 25 December 2026 at 4:30 PM IST, then one a day.</p>{% endif %}</section>
